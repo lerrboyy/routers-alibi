@@ -1,6 +1,6 @@
 # The Router's Alibi
 
-[![competition](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/lerrboyy/routers-alibi/competition.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
+[![competition](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
 [![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/lerrboyy/routers-alibi/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
 [![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/lerrboyy/routers-alibi/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
 
